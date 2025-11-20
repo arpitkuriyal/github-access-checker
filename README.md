@@ -24,4 +24,4 @@ or public_repo (for public repos)
 
 
 ## Run the script
-`./script.sh <owner> <repo>`
+`./main.sh <owner> <repo>`
